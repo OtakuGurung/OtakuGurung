@@ -1,10 +1,10 @@
 <!-- Animated card layout adapted from https://github.com/Nabin0433/Nabin0433 -->
 <p align="center">
-  <img src="./assets/sonia-luffy-hero.svg" width="100%" alt="Sonia Gurung · Full-stack developer and QA engineer from Bhutan, based in Nepal. Animated Straw Hat Luffy intro." />
+  <img src="./assets/sonia-luffy-hero.svg" width="100%" alt="Sonia Gurung · Full-stack developer and QA engineer from Bhutan, based in Nepal. Chibi Luffy winks in a pastel postcard with floating petals." />
 </p>
 
 <p align="center">
-  <img src="./assets/sonia-luffy-gear-five.gif" width="100%" alt="Luffy slowly awakens Gear 5. White clouds gather over a golden ocean sunrise as his hair turns white and he breaks into laughter." />
+  <img src="./assets/sonia-luffy-gear-five.gif" width="100%" alt="Chibi Luffy slowly awakens Gear 5. Clouds curl into a heart over a pastel sea as his hair turns white and he breaks into laughter." />
 </p>
 
 <p align="center">
@@ -60,16 +60,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OtakuGurung"><img src="https://img.shields.io/badge/GitHub-F2BF66?style=for-the-badge&amp;logo=github&amp;logoColor=0A1422" alt="GitHub" /></a>
-  <a href="https://soniagurung.github.io/"><img src="https://img.shields.io/badge/Portfolio-65CCC7?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=0A1422" alt="Portfolio" /></a>
-  <a href="https://soniagurung.github.io/#work"><img src="https://img.shields.io/badge/Selected%20Work-F2846C?style=for-the-badge" alt="Selected work" /></a>
-  <a href="https://soniagurung.github.io/#contact"><img src="https://img.shields.io/badge/Contact-83D7AC?style=for-the-badge&amp;logo=maildotru&amp;logoColor=0A1422" alt="Contact" /></a>
+  <a href="https://github.com/OtakuGurung"><img src="https://img.shields.io/badge/GitHub-A83E69?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF" alt="GitHub" /></a>
+  <a href="https://soniagurung.github.io/"><img src="https://img.shields.io/badge/Portfolio-237569?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=FFFFFF" alt="Portfolio" /></a>
+  <a href="https://soniagurung.github.io/#work"><img src="https://img.shields.io/badge/Selected%20Work-A9523B?style=for-the-badge" alt="Selected work" /></a>
+  <a href="https://soniagurung.github.io/#contact"><img src="https://img.shields.io/badge/Contact-6950A4?style=for-the-badge&amp;logo=maildotru&amp;logoColor=FFFFFF" alt="Contact" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=OtakuGurung&amp;color=d38c3e&amp;style=for-the-badge&amp;label=VISITORS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=OtakuGurung&amp;color=a83e69&amp;style=for-the-badge&amp;label=VISITORS" alt="Profile views" />
 </p>
 
 <p align="center">
   <img src="./assets/sonia-luffy-walk.gif" width="90" alt="Chibi Luffy walking" />
+  <img src="./assets/sonia-luffy-flower.gif" width="110" alt="Chibi Luffy winks and offers a pink flower" />
 </p>

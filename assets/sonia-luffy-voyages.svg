@@ -2,68 +2,117 @@
   <title id="title">Featured Voyages</title>
   <desc id="description">MetLife Upwise, Archery Garage, Neto Group, and Redstone Herbs from Sonia Gurung’s portfolio.</desc>
   <defs>
-    <linearGradient id="surface" x2="0" y2="1"><stop stop-color="#162334"/><stop offset="1" stop-color="#0a1422"/></linearGradient>
-    <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#f2bf66" stop-opacity=".65"/><stop offset=".5" stop-color="#344354"/><stop offset="1" stop-color="#65ccc7" stop-opacity=".6"/></linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r=".8" fill="#fff" fill-opacity=".05"/></pattern>
-    <rect id="row" x="36" y="-25" width="1208" height="50" rx="12"/>
+    <linearGradient id="surface" x2="0" y2="1">
+      <stop stop-color="#fffaf2" />
+      <stop offset="1" stop-color="#fdeaf0" />
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#a83e69" stop-opacity=".65" />
+      <stop offset=".5" stop-color="#e7c4d2" />
+      <stop offset="1" stop-color="#237569" stop-opacity=".6" />
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r=".8" fill="#fff" fill-opacity=".05" />
+    </pattern>
+    <rect id="row" x="36" y="-25" width="1208" height="50" rx="12" />
   </defs>
   <style>
     text { font-family: system-ui, sans-serif; dominant-baseline: central; }
-    .title { fill:#fff1dd; font-size:34px; font-weight:700; }
+    .title { fill:#422a3e; font-size:34px; font-weight:700; }
     .label, .chip { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:14px; }
-    .label { fill:#aabfc9; letter-spacing:1.6px; font-weight:700; }
-    .chip { fill:#a3dfd8; text-anchor:middle; }
-    .name { fill:#ffd68b; font-size:22px; font-weight:700; }
-    .kind { fill:#d2e2e7; font-size:20px; }
-    .row-bg { fill:#fff; fill-opacity:.025; stroke:#344354; }
-    .chip-bg { fill:#65ccc7; fill-opacity:.08; stroke:#65ccc7; stroke-opacity:.28; }
+    .label { fill:#694c66; letter-spacing:1.6px; font-weight:700; }
+    .chip { fill:#205f55; text-anchor:middle; }
+    .name { fill:#9d3c64; font-size:22px; font-weight:700; }
+    .kind { fill:#5d4058; font-size:20px; }
+    .row-bg { fill:#ae436d; fill-opacity:.065; stroke:#e7c4d2; }
+    .chip-bg { fill:#237569; fill-opacity:.08; stroke:#237569; stroke-opacity:.28; }
     @media (prefers-reduced-motion:no-preference) { .voyage { animation:arrive .55s ease-out both; animation-delay:var(--delay,0ms); } }
     @keyframes arrive { from { opacity:.65; translate:0 5px; } to { opacity:1; translate:0 0; } }
-  </style>
-  <rect width="1280" height="456" rx="24" fill="url(#surface)"/>
-  <rect width="1280" height="456" rx="24" fill="url(#dots)"/>
-  <rect x=".75" y=".75" width="1278.5" height="454.5" rx="23.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+.sonia-petal, .sonia-star { transform-box:fill-box; transform-origin:center; }
+@media (prefers-reduced-motion:no-preference) {
+  .sonia-petal { animation:sonia-drift 7s ease-in-out infinite; animation-delay:var(--delay); }
+  .sonia-star { animation:sonia-twinkle 4.8s ease-in-out infinite; animation-delay:var(--delay); }
+  .sonia-tide { animation:sonia-current 12s linear infinite; }
+}
+@keyframes sonia-drift {
+  0%,100% { translate:0 0; rotate:-7deg; }
+  50% { translate:4px -10px; rotate:13deg; }
+}
+@keyframes sonia-twinkle {
+  0%,100% { opacity:.42; scale:.82; }
+  50% { opacity:1; scale:1.10; }
+}
+@keyframes sonia-current { to { stroke-dashoffset:-38; } }
+</style>
+  <rect width="1280" height="456" rx="24" fill="url(#surface)" />
+  <rect width="1280" height="456" rx="24" fill="url(#dots)" />
+  <rect x=".75" y=".75" width="1278.5" height="454.5" rx="23.25" fill="none" stroke="url(#edge)" stroke-width="1.5" />
   <g transform="translate(62 65)">
-    <circle r="23" fill="#f2bf66" fill-opacity=".10" stroke="#f2bf66" stroke-opacity=".4"/>
-    <path d="M-8 1Q-7-9 0-9Q7-9 8 1Z" fill="#f2bf66"/>
-    <path d="M-13 2Q0 0 13 2Q12 6 0 6Q-12 6-13 2Z" fill="#ffe6a2"/>
-    <path d="M-8-1H8V2H-8z" fill="#dd5c4c"/>
+    <circle r="23" fill="#a83e69" fill-opacity=".10" stroke="#a83e69" stroke-opacity=".4" />
+    <path d="M-8 1Q-7-9 0-9Q7-9 8 1Z" fill="#a83e69" />
+    <path d="M-13 2Q0 0 13 2Q12 6 0 6Q-12 6-13 2Z" fill="#ffe6a2" />
+    <path d="M-8-1H8V2H-8z" fill="#bc4b62" />
   </g>
   <text x="101" y="65" class="title">Featured Voyages</text>
-  <path d="M36 106H1244" stroke="#425567"/>
+  <path d="M36 106H1244" stroke="#e6b5c7" />
   <text x="60" y="136" class="label">PROJECT</text>
   <text x="373" y="136" class="label">WHAT IT IS</text>
   <text x="830" y="136" class="label">CONTRIBUTION</text>
   <g class="voyage" transform="translate(0 183)" style="--delay:0ms">
-    <use href="#row" class="row-bg"/>
+    <use href="#row" class="row-bg" />
     <text x="60" class="name">MetLife Upwise</text>
     <text x="373" class="kind">Mobile app</text>
-    <rect x="830" y="-15" width="222" height="30" rx="9" class="chip-bg"/>
+    <rect x="830" y="-15" width="222" height="30" rx="9" class="chip-bg" />
     <text x="941.0" class="chip">Full-stack development</text>
-    <rect x="1064" y="-15" width="42" height="30" rx="9" class="chip-bg"/>
+    <rect x="1064" y="-15" width="42" height="30" rx="9" class="chip-bg" />
     <text x="1085.0" class="chip">QA</text>
   </g>
   <g class="voyage" transform="translate(0 253)" style="--delay:65ms">
-    <use href="#row" class="row-bg"/>
+    <use href="#row" class="row-bg" />
     <text x="60" class="name">Archery Garage</text>
     <text x="373" class="kind">E-commerce website</text>
-    <rect x="830" y="-15" width="204" height="30" rx="9" class="chip-bg"/>
+    <rect x="830" y="-15" width="204" height="30" rx="9" class="chip-bg" />
     <text x="932.0" class="chip">Frontend development</text>
-    <rect x="1046" y="-15" width="42" height="30" rx="9" class="chip-bg"/>
+    <rect x="1046" y="-15" width="42" height="30" rx="9" class="chip-bg" />
     <text x="1067.0" class="chip">QA</text>
   </g>
   <g class="voyage" transform="translate(0 323)" style="--delay:130ms">
-    <use href="#row" class="row-bg"/>
+    <use href="#row" class="row-bg" />
     <text x="60" class="name">Neto Group</text>
     <text x="373" class="kind">AI company website</text>
-    <rect x="830" y="-15" width="42" height="30" rx="9" class="chip-bg"/>
+    <rect x="830" y="-15" width="42" height="30" rx="9" class="chip-bg" />
     <text x="851.0" class="chip">QA</text>
   </g>
   <g class="voyage" transform="translate(0 393)" style="--delay:195ms">
-    <use href="#row" class="row-bg"/>
+    <use href="#row" class="row-bg" />
     <text x="60" class="name">Redstone Herbs</text>
     <text x="373" class="kind">Herbal products store</text>
-    <rect x="830" y="-15" width="42" height="30" rx="9" class="chip-bg"/>
+    <rect x="830" y="-15" width="42" height="30" rx="9" class="chip-bg" />
     <text x="851.0" class="chip">QA</text>
+  </g>
+  <g aria-hidden="true" pointer-events="none">
+    <g transform="translate(1181 66) scale(0.9)">
+      <g class="sonia-petal" style="--delay:-0.00s">
+        <path d="M0-4C-9-17-14-5-7-1C-17 6-6 13 0 6C6 13 17 6 7-1C14-5 9-17 0-4Z" fill="#df96b4" fill-opacity=".86" />
+        <circle r="2.7" fill="#f7d39b" />
+      </g>
+    </g>
+    <g transform="translate(1210 62) scale(0.74)">
+      <g class="sonia-star" style="--delay:-0.77s">
+        <path d="M0-10Q1-2 9 0Q1 2 0 10Q-1 2-9 0Q-1-2 0-10Z" fill="#cf9b55" fill-opacity=".86" />
+      </g>
+    </g>
+    <g transform="translate(1151 89) scale(0.62)">
+      <g class="sonia-petal" style="--delay:-1.54s">
+        <path d="M0 0C-11-7-15-15-7-16C-2-17 1-12 1-9C4-14 10-16 13-11C16-6 11 0 0 0Z" fill="#db8cac" fill-opacity=".86" />
+      </g>
+    </g>
+    <g transform="translate(1215 420) scale(0.56)">
+      <g class="sonia-petal" style="--delay:-2.31s">
+        <path d="M0 0C-11-7-15-15-7-16C-2-17 1-12 1-9C4-14 10-16 13-11C16-6 11 0 0 0Z" fill="#db8cac" fill-opacity=".86" />
+      </g>
+    </g>
+    <path class="sonia-tide" d="M1038 432q21-15 43 0t43 0t43 0t43 0" fill="none" stroke="#d694aa" stroke-opacity=".64" stroke-width="1.6" stroke-dasharray="15 4" stroke-linecap="round" />
   </g>
 </svg>

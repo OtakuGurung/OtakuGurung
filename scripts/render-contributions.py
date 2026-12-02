@@ -11,7 +11,7 @@ from urllib.request import Request, urlopen
 
 USERNAME = "OtakuGurung"
 OUTPUT = Path(__file__).resolve().parents[1] / "profile-3d-contrib/grand-line-map.svg"
-COLORS = ("#1c394b", "#24647a", "#3797a6", "#5fc6bd", "#f6c66d")
+COLORS = ("#eadce9", "#add8ce", "#69b5aa", "#398779", "#b4537a")
 HEIGHTS = (0, 10, 22, 40, 65)
 
 
@@ -78,8 +78,8 @@ def tower(x, y, day, level, count):
         base_right = (right[0], right[1] + height)
         base_front = (front[0], front[1] + height)
         base_left = (left[0], left[1] + height)
-        yield polygon((right, front, base_front, base_right), "#245970")
-        yield polygon((left, front, base_front, base_left), "#183746")
+        yield polygon((right, front, base_front, base_right), "#927694")
+        yield polygon((left, front, base_front, base_left), "#735676")
     yield polygon((far, right, front, left), COLORS[level])
     yield "</g>"
 
@@ -101,17 +101,17 @@ def weekday_radar(days):
     yield '<text x="1000" y="76" text-anchor="middle" class="label">CONTRIBUTIONS BY WEEKDAY</text>'
     for fraction in (.25, .50, .75, 1):
         coords = " ".join(f"{x:.1f},{y:.1f}" for x, y in points([fraction] * 7))
-        yield f'<polygon points="{coords}" fill="none" stroke="#465f72" stroke-dasharray="3 5"/>'
+        yield f'<polygon points="{coords}" fill="none" stroke="#d4adc4" stroke-dasharray="3 5"/>'
     for x, y in points([1] * 7):
-        yield f'<path d="M{center_x} {center_y}L{x:.1f} {y:.1f}" stroke="#324759"/>'
+        yield f'<path d="M{center_x} {center_y}L{x:.1f} {y:.1f}" stroke="#e3c8d6"/>'
     largest = max(1, *totals)
     for label, (x, y) in zip(("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"), points([1.18] * 7)):
         yield f'<text x="{x:.1f}" y="{y:.1f}" class="muted" dominant-baseline="middle" text-anchor="middle">{label}</text>'
     data = points([count / largest for count in totals])
     coords = " ".join(f"{x:.1f},{y:.1f}" for x, y in data)
-    yield f'<polygon points="{coords}" fill="#5fc6bd" fill-opacity=".35" stroke="#f6c66d" stroke-width="2"/>'
+    yield f'<polygon points="{coords}" fill="#69b5aa" fill-opacity=".35" stroke="#9c3464" stroke-width="2"/>'
     for (x, y), count in zip(data, totals):
-        yield f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="#ffdb95"><title>{count} contributions</title></circle>'
+        yield f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="#9c3464"><title>{count} contributions</title></circle>'
     yield "</g>"
 
 
@@ -157,20 +157,23 @@ def render(days):
   <defs>
     <style>
       .label, .muted {{ font-family: Menlo, Consolas, monospace; }}
-      .label {{ font-size:17px; fill:#f5c878; letter-spacing:1.4px; }}
-      .muted {{ font-size:16px; fill:#b5c9d0; }}
-      .total {{ font-family:system-ui,sans-serif; font-weight:700; fill:#fff1dd; }}
+      .label {{ font-size:17px; fill:#963b64; letter-spacing:1.4px; }}
+      .muted {{ font-size:16px; fill:#694c66; }}
+      .total {{ font-family:system-ui,sans-serif; font-weight:700; fill:#422a3e; }}
       @media (prefers-reduced-motion: no-preference) {{
         .tower {{ transform-box:fill-box; transform-origin:center bottom; animation:rise .65s ease-out both; }}
+        .tide {{ animation:drift 14s linear infinite; }}
       }}
       @keyframes rise {{ from {{ transform:scaleY(.28); }} to {{ transform:scaleY(1); }} }}
+      @keyframes drift {{ to {{ stroke-dashoffset:-48; }} }}
     </style>
     <radialGradient id="background" cx=".8" cy=".25" r=".85">
-      <stop stop-color="#142d40"/>
-      <stop offset="1" stop-color="#0a1422"/>
+      <stop stop-color="#fffaf2"/>
+      <stop offset="1" stop-color="#fdeaf0"/>
     </radialGradient>
   </defs>
-  <rect x=".75" y=".75" width="1278.5" height="848.5" rx="23.25" fill="url(#background)" stroke="#4c6273" stroke-width="1.5"/>
+  <rect x=".75" y=".75" width="1278.5" height="848.5" rx="23.25" fill="url(#background)" stroke="#ddb6cb" stroke-width="1.5"/>
+  <path d="M930 802q23-18 46 0t46 0t46 0t46 0t46 0t46 0" class="tide" fill="none" stroke="#af7796" stroke-opacity=".57" stroke-width="2" stroke-dasharray="18 6"/>
   <text x="42" y="45" class="label">// GRAND LINE CONTRIBUTION MAP</text>
   <text x="1238" y="45" text-anchor="end" class="muted">{period}</text>"""]
     for y, x, activity in sorted(marked_days):
